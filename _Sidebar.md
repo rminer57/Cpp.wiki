@@ -26,8 +26,15 @@ RTOS and Frameworks
 * [circuitscribe](https://www.circuitscribe.com/)
 * [embedded-computing](http://www.embedded-computing.com/)
 
-## Books and Training
-* tbd.
+## Blogs
+* [embeddedRelated](https://www.embeddedrelated.com/blogs.php)
+* [micrium](https://www.micrium.com/category/blog/)
+
+Books
+* [Embedded-C-Coding-Standard](https://barrgroup.com/Embedded-Systems/Books/Embedded-C-Coding-Standard?utm=barrc_er)
+
+Videos
+* To Be Added.
 
 ## References
 * [Embedded Systems Glossary](http://www.netrino.com/Embedded-Systems/Glossary)
