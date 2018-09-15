@@ -17,9 +17,9 @@ RTOS and Frameworks
 * [Qp](https://www.state-machine.com/)
 
 ## Hardware
-* [name](https://www.allaboutcircuits.com/)
-* [name](https://www.circuitlab.com/)
-* [name](http://everycircuit.com/)
+* [allaboutcircuits](https://www.allaboutcircuits.com/)
+* [circuitlab](https://www.circuitlab.com/)
+* [everycircuit](http://everycircuit.com/)
 
 ## Misc
 * [INAV](https://github.com/iNavFlight/inav/wiki)
