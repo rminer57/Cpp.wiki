@@ -1,1 +1,1 @@
-_See Also:_  [My LinkedIn](https://www.linkedin.com/in/randall-miner-bsce/)
+[About me](https://www.linkedin.com/in/randall-miner-bsce/)
