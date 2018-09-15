@@ -1,0 +1,34 @@
+# Links Of Interest
+
+## Some Links
+* [embedded.com](https://www.embedded.com/) 
+* [MISRA-C Pubs](https://www.misra.org.uk/Publications/tabid/57/Default.aspx)
+* [zephyr project](https://www.zephyrproject.org/)
+* [Writing safer MISRA C Code](https://blogs.mentor.com/colinwalls/blog/2016/05/16/writing-safer-clearer-c-misra-c/?cmpid=11885)
+
+RTOS and Frameworks
+* [POSIX IEEE](http://pubs.opengroup.org/onlinepubs/9699919799/)
+* [RTOS List](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)
+* [wikibooks embedded](https://en.wikibooks.org/wiki/Embedded_Systems/Common_RTOS)
+* [Open Source RTOS List](https://www.osrtos.com/)
+* [Free RTOS](https://www.freertos.org/)
+* [Robot Operating System](http://www.ros.org/)
+* [yocto project](https://www.yoctoproject.org/)
+* [Qp](https://www.state-machine.com/)
+
+## Hardware
+* [name](https://www.allaboutcircuits.com/)
+* [name](https://www.circuitlab.com/)
+* [name](http://everycircuit.com/)
+
+## Misc
+* [INAV](https://github.com/iNavFlight/inav/wiki)
+* [circuitscribe](https://www.circuitscribe.com/)
+* [embedded-computing](http://www.embedded-computing.com/)
+
+## Books and Training
+* tbd.
+
+## References
+* [Embedded Systems Glossary](http://www.netrino.com/Embedded-Systems/Glossary)
+
