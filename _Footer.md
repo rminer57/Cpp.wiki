@@ -1,1 +1,1 @@
-[About me](https://www.linkedin.com/in/randall-miner-bsce/)
+[About the author](https://www.linkedin.com/in/randall-miner-bsce/)
