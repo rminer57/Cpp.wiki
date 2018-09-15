@@ -1,1 +1,1 @@
-_Custom Footer tbd._
+_See Also:_  [My LinkedIn](https://www.linkedin.com/in/randall-miner-bsce/)
