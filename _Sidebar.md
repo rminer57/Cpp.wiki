@@ -1,12 +1,6 @@
-# Links Of Interest
+# Links
 
-## Some Links
-* [embedded.com](https://www.embedded.com/) 
-* [MISRA-C Pubs](https://www.misra.org.uk/Publications/tabid/57/Default.aspx)
-* [zephyr project](https://www.zephyrproject.org/)
-* [Writing safer MISRA C Code](https://blogs.mentor.com/colinwalls/blog/2016/05/16/writing-safer-clearer-c-misra-c/?cmpid=11885)
-
-RTOS and Frameworks
+## RTOS and Frameworks
 * [POSIX IEEE](http://pubs.opengroup.org/onlinepubs/9699919799/)
 * [RTOS List](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)
 * [wikibooks embedded](https://en.wikibooks.org/wiki/Embedded_Systems/Common_RTOS)
@@ -21,10 +15,20 @@ RTOS and Frameworks
 * [circuitlab](https://www.circuitlab.com/)
 * [everycircuit](http://everycircuit.com/)
 
+## Firmware - Software
+* tbd.
+
+## Tools
+* [Programmer's Calculator](http://calc.penjee.com/)
+
 ## Misc
 * [INAV](https://github.com/iNavFlight/inav/wiki)
 * [circuitscribe](https://www.circuitscribe.com/)
 * [embedded-computing](http://www.embedded-computing.com/)
+* [embedded.com](https://www.embedded.com/) 
+* [MISRA-C Pubs](https://www.misra.org.uk/Publications/tabid/57/Default.aspx)
+* [zephyr project](https://www.zephyrproject.org/)
+* [Writing safer MISRA C Code](https://blogs.mentor.com/colinwalls/blog/2016/05/16/writing-safer-clearer-c-misra-c/?cmpid=11885)
 
 ## Blogs
 * [embeddedRelated](https://www.embeddedrelated.com/blogs.php)
@@ -33,9 +37,8 @@ RTOS and Frameworks
 Books
 * [Embedded-C-Coding-Standard](https://barrgroup.com/Embedded-Systems/Books/Embedded-C-Coding-Standard?utm=barrc_er)
 
-Videos
-* To Be Added.
-
-## References
+## References and Standards
 * [Embedded Systems Glossary](http://www.netrino.com/Embedded-Systems/Glossary)
 
+Videos
+* To Be Added.
