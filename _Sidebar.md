@@ -34,11 +34,11 @@
 * [embeddedRelated](https://www.embeddedrelated.com/blogs.php)
 * [micrium](https://www.micrium.com/category/blog/)
 
-Books
+## Books
 * [Embedded-C-Coding-Standard](https://barrgroup.com/Embedded-Systems/Books/Embedded-C-Coding-Standard?utm=barrc_er)
 
 ## References and Standards
 * [Embedded Systems Glossary](http://www.netrino.com/Embedded-Systems/Glossary)
 
-Videos
+## Videos
 * To Be Added.
